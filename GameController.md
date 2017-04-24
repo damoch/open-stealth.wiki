@@ -43,25 +43,26 @@ GameController class controls game's runtime. It's responsible for saving and lo
 
 ### SetItemFlag
 **Type:** static void  
-**Params:** string key
+**Params:** string key  
 **Description:** Sets collected flag for item to true. 
 
 ## Private methods:
 ### GameFinished
 **Type:** void  
-**Params:** None
+**Params:** None  
 **Description:** Ends the game, when player reaches endgoal.
 
 ### GetGameData
-**Type:** SaveDataDto
-**Params:** None
+**Type:** SaveDataDto  
+**Params:** None  
 **Description:** Returns current transfer object with data about current play session. Used for saving.
 
 ### SetGameData
-**Type:** void
-**Params:** SaveDataDto dto, string saveName
+**Type:** void  
+**Params:** SaveDataDto dto, string saveName  
 **Description:** Sets data from DTO. saveName parameter is used to continue loading, when change of room is necessary.
+
 ### Update
-**Type:** void
-**Params:** None
+**Type:** void  
+**Params:** None  
 **Description:** Main loop proceeded in every game frame.
